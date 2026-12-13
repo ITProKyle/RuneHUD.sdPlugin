@@ -1,0 +1,28 @@
+{
+    "allowCompoundWords": true,
+    "import": [
+        "@itprokyle/cspell-dict/cspell-ext.json"
+    ],
+    "maxNumberOfProblems": 100,
+    "version": "0.2",
+    "words": [
+        "Amlodd",
+        "Cadarn",
+        "Crwys",
+        "elgato",
+        "Gloop",
+        "Gloop\u2019s",
+        "Hefin",
+        "imgs",
+        "Iorwerth",
+        "Ithell",
+        "Jagex",
+        "librsvg",
+        "Meilyr",
+        "Prifddinas",
+        "rsvg",
+        "Seren",
+        "Trahaearn",
+        "xlink"
+    ]
+}

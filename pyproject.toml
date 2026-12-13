@@ -1,0 +1,31 @@
+[project]
+name = "streamdeck-runescape"
+version = "0.0.0"
+authors = [
+  { email = "kyle@finley.sh", name = "Kyle Finley" },
+]
+dependencies = [
+]
+description = ""
+readme = "README.md"
+requires-python = ">=3.14"
+
+[tool.poetry]
+package-mode = false
+
+[tool.tomlsort]
+all = true
+in_place = true
+overrides.project.first = ["name", "version"]
+sort_first = ["project", "tool", "tool.poetry"]
+spaces_before_inline_comment = 2
+trailing_comma_inline_array = true
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+
+[dependency-groups]
+dev = [
+  "pre-commit (>=4.7.0,<5.0.0)",
+]

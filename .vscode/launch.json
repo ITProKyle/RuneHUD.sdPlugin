@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "name": "Attach to Plugin",
+            "outFiles": [
+                "${workspaceFolder}/*.sdPlugin/bin/**/*.js"
+            ],
+            "processId": "${command:PickProcess}",
+            "request": "attach",
+            "resolveSourceMapLocations": [
+                "${workspaceFolder}/**"
+            ],
+            "type": "node"
+        }
+    ],
+    "version": "0.2.0"
+}

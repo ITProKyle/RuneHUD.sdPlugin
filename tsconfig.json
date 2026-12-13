@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "customConditions": [
+      "node"
+    ],
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "noImplicitOverride": true
+  },
+  "exclude": [
+    "node_modules"
+  ],
+  "extends": "@tsconfig/node24/tsconfig.json",
+  "include": [
+    "src/**/*.ts"
+  ]
+}

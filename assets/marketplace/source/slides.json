@@ -1,0 +1,98 @@
+{
+    "01-active": {
+        "body": [
+            "See both clan names and crests",
+            "on a single key."
+        ],
+        "key": {
+            "clans": [
+                "Meilyr",
+                "Hefin"
+            ],
+            "label": "ACTIVE"
+        },
+        "layout": "feature",
+        "tag": "Voice of Seren",
+        "title": [
+            "Which clans",
+            "are active?"
+        ]
+    },
+    "02-refresh": {
+        "body": [
+            "Or let the key check automatically",
+            "at five past each hour."
+        ],
+        "key": {
+            "clans": [
+                "Meilyr",
+                "Hefin"
+            ],
+            "label": "REFRESHING"
+        },
+        "layout": "reverse",
+        "note": "Adjust the delay from 0 to 59 minutes.",
+        "tag": "Voice of Seren",
+        "title": [
+            "Press to refresh"
+        ]
+    },
+    "03-last-known": {
+        "body": [
+            "The last known clans stay visible",
+            "with their reported hour in UTC."
+        ],
+        "bodySpacing": 64,
+        "dim": 0.45,
+        "key": {
+            "clans": [
+                "Cadarn",
+                "Amlodd"
+            ],
+            "label": "LAST 14:00 UTC"
+        },
+        "layout": "feature",
+        "offsets": [
+            -8,
+            -6
+        ],
+        "position": [
+            1150,
+            205,
+            534
+        ],
+        "tag": "Voice of Seren",
+        "title": [
+            "Waiting for a",
+            "new report?"
+        ],
+        "titleSpacing": 127
+    },
+    "thumbnail": {
+        "body": [
+            "Clan bonuses on your Stream Deck"
+        ],
+        "layout": "landscape",
+        "tag": "RuneScape",
+        "title": [
+            "Voice of Seren"
+        ]
+    },
+    "thumbnail-key": {
+        "body": [
+            "Voice of Seren"
+        ],
+        "key": {
+            "clans": [
+                "Meilyr",
+                "Hefin"
+            ],
+            "label": "ACTIVE"
+        },
+        "layout": "cover",
+        "tag": "Stream Deck Plugin",
+        "title": [
+            "RuneScape"
+        ]
+    }
+}
