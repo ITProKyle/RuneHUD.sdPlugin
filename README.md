@@ -6,9 +6,7 @@ Stream Deck plugin for RuneScape.
 
 ## Features
 
-| Action                            | Description                                                    | Keys | Dials |
-| --------------------------------- | -------------------------------------------------------------- | :--: | :---: |
-| [Voice of Seren](#voice-of-seren) | Shows both clans receiving the hourly bonus. Press to refresh. | Yes  |  No   |
+- [Voice of Seren](#voice-of-seren): Shows the active Voice of Seren clans.
 
 ### Voice of Seren
 
