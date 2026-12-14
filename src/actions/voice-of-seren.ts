@@ -25,7 +25,7 @@ function image(report: Report | undefined, feedback: boolean) {
 	return "data:image/svg+xml;base64," + Buffer.from(svg).toString("base64");
 }
 
-@action({ UUID: "sh.finley.kyle-finley.runescape.voice-of-seren" })
+@action({ UUID: "sh.finley.kyle.runescape.voice-of-seren" })
 export class VoiceOfSeren extends SingletonAction<Settings> {
 	private feedback = new RefreshFeedback();
 	private visible = new Map<string, number | undefined>();

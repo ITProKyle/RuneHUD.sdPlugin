@@ -15,7 +15,7 @@
                 }
             ],
             "Tooltip": "Shows the two Prifddinas clans receiving the Voice of Seren bonus, using the same reports as the RuneScape Wiki. Refreshes hourly or when pressed. If the current hour is unreported, LAST shows the previous pair and when they were active in UTC.",
-            "UUID": "sh.finley.kyle-finley.runescape.voice-of-seren"
+            "UUID": "sh.finley.kyle.runescape.voice-of-seren"
         }
     ],
     "Author": "Kyle Finley",
@@ -45,6 +45,6 @@
     },
     "SupportURL": "https://github.com/ITProKyle/streamdeck-runescape/issues",
     "URL": "https://github.com/ITProKyle/streamdeck-runescape",
-    "UUID": "sh.finley.kyle-finley.runescape",
+    "UUID": "sh.finley.kyle.runescape",
     "Version": "0.1.0.0"
 }
