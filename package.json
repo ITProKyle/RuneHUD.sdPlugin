@@ -18,7 +18,7 @@
   "scripts": {
     "build": "rollup -c",
     "marketplace": "node scripts/marketplace.mjs",
-    "pack": "npm run build && node scripts/pack.mjs",
+    "pack": "streamdeck pack sh.finley.kyle.runescape.sdPlugin --force --output dist/",
     "test": "node --test test/*.test.mjs",
     "watch": "rollup -c -w --watch.onEnd=\"streamdeck restart sh.finley.kyle.runescape\""
   },

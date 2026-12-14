@@ -22,7 +22,7 @@ The clan crests from the [RuneScape Wiki](https://runescape.wiki/w/Voice_of_Sere
 
 ## Development
 
-With Node.js 24, run `npm ci`, `npm test`, then `npm run build`. Run `npm run pack` to rebuild and package the installer. The script copies `runescape.sdPlugin` into a temporary folder named after the plugin UUID to satisfy Elgato’s directory naming requirement.
+With Node.js 24, run `npm ci`, `npm test`, then `npm run build`. Run `npm run pack` to rebuild and package the installer.
 
 See [Marketplace artwork](assets/marketplace/source/README.md) to update the thumbnails and gallery with `npm run marketplace`.
 

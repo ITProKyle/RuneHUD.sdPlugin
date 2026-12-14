@@ -26,7 +26,7 @@ function seren({ label, clans }) {
 	const refreshing = label === "REFRESHING";
 	const color = refreshing ? "white" : label === "ACTIVE" ? "#86e6fa" : "#ffcb78";
 	const crests = clans.map((name, i) => {
-		const src = png(`runescape.sdPlugin/imgs/actions/seren/${name}_Clan.png`);
+		const src = png(`sh.finley.kyle.runescape.sdPlugin/imgs/actions/seren/${name}_Clan.png`);
 		return `<image x="${4 + 72*i}" y="29" width="64" height="77" xlink:href="${src}"/>`
 			+ text(36 + 72*i, 129, name, name.length > 8 ? 13 : 15, "white", "Arial", "normal", 0, "middle");
 	});

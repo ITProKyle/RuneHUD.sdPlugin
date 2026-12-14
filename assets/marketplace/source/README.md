@@ -18,7 +18,7 @@ Copy a slide in the JSON file. Give it a unique lowercase name with digits or hy
     "tag": "RuneScape",
     "title": ["Feature name"],
     "body": ["What the key shows", "and what a press does."],
-    "key": { "image": "runescape.sdPlugin/imgs/plugin/marketplace@2x.png" }
+    "key": { "image": "sh.finley.kyle.runescape.sdPlugin/imgs/plugin/marketplace@2x.png" }
   }
 }
 ```
