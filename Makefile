@@ -16,7 +16,7 @@ help: ## show this message
 build: ## build the project for testing
 	@npm run build
 
-fix: run.pre-commit ## run all automatic fixes
+fix: lint.fix format run.pre-commit ## run all automatic fixes
 
 fix.md: ## automatically fix markdown files
 	@poetry run pre-commit run mdformat --all-files

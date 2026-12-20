@@ -66,20 +66,3 @@ repos:
           (?x)^(
             .github/pull_request_template.md
           )$
-  - repo: local
-    hooks:
-      - id: eslint
-        name: Lint scripts
-        language: system
-        entry: node_modules/.bin/eslint --fix --max-warnings 0
-        files: '\.([cm]?[jt]s|html)$'
-      - id: html-validate
-        name: Validate HTML
-        language: system
-        entry: node_modules/.bin/html-validate --fix
-        files: '\.html$'
-      - id: prettier
-        name: Format JavaScript, TypeScript and HTML
-        language: system
-        entry: node_modules/.bin/prettier --write
-        files: '\.([cm]?[jt]s|html)$'
