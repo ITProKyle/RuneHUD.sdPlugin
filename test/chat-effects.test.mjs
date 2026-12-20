@@ -38,12 +38,16 @@ test("each animation moves independently and combines with every glow", () => {
 });
 
 test("glows move at a steady rate across every shade and loop boundary", () => {
-	for (const [color, period] of [["glow1", 6000], ["glow2", 4000], ["glow3", 4000]]) {
-		const sample = now => {
+	for (const [color, period] of [
+		["glow1", 6000],
+		["glow2", 4000],
+		["glow3", 4000],
+	]) {
+		const sample = (now) => {
 			const { svg, interval } = frame(color, "", now);
 			assert.equal(interval, 50);
 			const hex = svg.match(/<g fill="#([0-9a-f]{6})">/)[1];
-			return hex.match(/../g).map(channel => parseInt(channel, 16));
+			return hex.match(/../g).map((channel) => parseInt(channel, 16));
 		};
 		let previous = sample(0);
 		for (let now = 50; now <= period; now += 50) {

@@ -1,4 +1,10 @@
-import streamDeck, { action, SingletonAction, type DidReceiveSettingsEvent, type WillAppearEvent, type WillDisappearEvent } from "@elgato/streamdeck";
+import streamDeck, {
+	action,
+	SingletonAction,
+	type DidReceiveSettingsEvent,
+	type WillAppearEvent,
+	type WillDisappearEvent,
+} from "@elgato/streamdeck";
 import { readFileSync } from "node:fs";
 import { gameTime } from "../game-time";
 import { clockZone, type ZoneCatalog } from "../clock-zone";
@@ -24,15 +30,17 @@ export class GameClock extends SingletonAction<ClockSettings> {
 		const key = ev.action;
 		if (!key.isKey()) return;
 
-		const { face, formatter } = clockZone(ev.payload.settings.timeZone, zones, template, country =>
-			readFileSync(new URL(`../imgs/actions/clock/flags/${country}.png`, import.meta.url), "base64"));
+		const { face, formatter } = clockZone(ev.payload.settings.timeZone, zones, template, (country) =>
+			readFileSync(new URL(`../imgs/actions/clock/flags/${country}.png`, import.meta.url), "base64"),
+		);
 		const tick = () => {
 			const now = Date.now();
 			const { time, delay } = gameTime(now, formatter);
 			const { svg, interval } = clockFrame(face, time, now, ev.payload.settings);
-			this.timers.set(key.id, setTimeout(tick, Math.min(delay, interval - now % interval)));
-			void key.setImage("data:image/svg+xml;base64," + Buffer.from(svg).toString("base64"))
-				.catch(error => streamDeck.logger.warn("Game clock update failed", error));
+			this.timers.set(key.id, setTimeout(tick, Math.min(delay, interval - (now % interval))));
+			void key
+				.setImage("data:image/svg+xml;base64," + Buffer.from(svg).toString("base64"))
+				.catch((error) => streamDeck.logger.warn("Game clock update failed", error));
 		};
 
 		clearTimeout(this.timers.get(key.id));

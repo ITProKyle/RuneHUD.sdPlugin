@@ -19,7 +19,7 @@ const config = {
 		sourcemap: isWatching,
 		sourcemapPathTransform: (relativeSourcePath, sourcemapPath) => {
 			return url.pathToFileURL(path.resolve(path.dirname(sourcemapPath), relativeSourcePath)).href;
-		}
+		},
 	},
 	plugins: [
 		{
@@ -33,12 +33,12 @@ const config = {
 			},
 		},
 		typescript({
-			mapRoot: isWatching ? "./" : undefined
+			mapRoot: isWatching ? "./" : undefined,
 		}),
 		nodeResolve({
 			browser: false,
 			exportConditions: ["node"],
-			preferBuiltins: true
+			preferBuiltins: true,
 		}),
 		commonjs(),
 		!isWatching && terser(),
@@ -48,9 +48,9 @@ const config = {
 				const zones = readFileSync(`${sdPlugin}/ui/zones.json`, "utf8");
 				this.emitFile({ fileName: "zones.js", source: `const clockZones = ${zones};`, type: "asset" });
 				this.emitFile({ fileName: "package.json", source: `{ "type": "module" }`, type: "asset" });
-			}
-		}
-	]
+			},
+		},
+	],
 };
 
 export default config;

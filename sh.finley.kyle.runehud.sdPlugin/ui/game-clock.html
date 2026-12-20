@@ -1,84 +1,112 @@
 <!doctype html>
 <html lang="en">
-<head>
-	<meta charset="utf-8">
-	<title>Clock</title>
-	<style>
-		body { color: #ccc; font: 12px system-ui; margin: 12px; }
-		label { display: grid; grid-template-columns: 90px 1fr; align-items: center; margin-bottom: 8px; }
-		select { min-width: 0; background: #393939; color: white; padding: 5px; border: 0; }
-	</style>
-</head>
-<body>
-	<label style="display:block">Time zone
-		<select id="timeZone" style="width:100%;margin-top:5px" disabled></select>
-	</label>
-	<script src="../bin/zones.js"></script>
-	<script src="clock-zones.js"></script>
-	<p><strong>flash2:wave:Selling lobbies!</strong></p>
-	<p>For decades, players have used chat effects to make a sale in the crowds of Varrock, Falador Park and the Grand Exchange. Give your clock the same treatment.</p>
-	<label>Text color
-		<select id="color" disabled>
-			<option value="">Default</option>
-			<option value="yellow">Yellow</option>
-			<option value="red">Red</option>
-			<option value="purple">Purple</option>
-			<option value="green">Green</option>
-			<option value="cyan">Cyan</option>
-			<option value="white">White</option>
-			<optgroup label="Flashing colors">
-				<option value="flash1">Flash1 · Red / yellow</option>
-				<option value="flash2">Flash2 · Cyan / blue</option>
-				<option value="flash3">Flash3 · Green / pale green</option>
-			</optgroup>
-			<optgroup label="Color fades">
-				<option value="glow1">Glow1 · Red to cyan and back</option>
-				<option value="glow2">Glow2 · Red to blue and back</option>
-				<option value="glow3">Glow3 · White, green and cyan</option>
-			</optgroup>
-		</select>
-	</label>
-	<label>Animation
-		<select id="motion" disabled>
-			<option value="">None</option>
-			<option value="wave">Wave</option>
-			<option value="wave2">Wave2</option>
-			<option value="shake">Shake</option>
-			<option value="scroll">Scroll</option>
-			<option value="slide">Slide</option>
-		</select>
-	</label>
-	<p>Flash effects alternate colors rapidly. Choose Default and None to restore the original clock.</p>
-	<script>
-		function connectElgatoStreamDeckSocket(port, context, event, info, actionInfo) {
-			const zone = document.getElementById("timeZone");
-			updateZones(zone, Date.now());
-			zone.onfocus = () => updateZones(zone, Date.now());
-			const socket = new WebSocket("ws://127.0.0.1:" + port);
-			const fields = document.querySelectorAll("select");
-			let settings = JSON.parse(actionInfo).payload.settings;
-			function display() {
-				for (const field of fields) {
-					field.value = settings[field.id] ?? "";
-					if (field.selectedIndex < 0) field.selectedIndex = 0;
-				}
+	<head>
+		<meta charset="utf-8" />
+		<title>Clock</title>
+		<style>
+			body {
+				color: #ccc;
+				font: 12px system-ui;
+				margin: 12px;
 			}
-			display();
-			socket.onopen = () => {
-				socket.send(JSON.stringify({ event, uuid: context }));
-				for (const field of fields) field.disabled = false;
-			};
-			socket.onmessage = ({ data }) => {
-				const message = JSON.parse(data);
-				if (message.event !== "didReceiveSettings") return;
-				settings = message.payload.settings;
+			label {
+				display: grid;
+				grid-template-columns: 90px 1fr;
+				align-items: center;
+				margin-bottom: 8px;
+			}
+			select {
+				min-width: 0;
+				background: #393939;
+				color: white;
+				padding: 5px;
+				border: 0;
+			}
+			.zone {
+				display: block;
+			}
+			#timeZone {
+				width: 100%;
+				margin-top: 5px;
+			}
+		</style>
+	</head>
+	<body>
+		<label class="zone"
+			>Time zone
+			<select id="timeZone" disabled></select>
+		</label>
+		<script src="../bin/zones.js"></script>
+		<script src="clock-zones.js"></script>
+		<p><strong>flash2:wave:Selling lobbies!</strong></p>
+		<p>
+			For decades, players have used chat effects to make a sale in the crowds of Varrock, Falador Park and the Grand
+			Exchange. Give your clock the same treatment.
+		</p>
+		<label
+			>Text color
+			<select id="color" disabled>
+				<option value="">Default</option>
+				<option value="yellow">Yellow</option>
+				<option value="red">Red</option>
+				<option value="purple">Purple</option>
+				<option value="green">Green</option>
+				<option value="cyan">Cyan</option>
+				<option value="white">White</option>
+				<optgroup label="Flashing colors">
+					<option value="flash1">Flash1 · Red / yellow</option>
+					<option value="flash2">Flash2 · Cyan / blue</option>
+					<option value="flash3">Flash3 · Green / pale green</option>
+				</optgroup>
+				<optgroup label="Color fades">
+					<option value="glow1">Glow1 · Red to cyan and back</option>
+					<option value="glow2">Glow2 · Red to blue and back</option>
+					<option value="glow3">Glow3 · White, green and cyan</option>
+				</optgroup>
+			</select>
+		</label>
+		<label
+			>Animation
+			<select id="motion" disabled>
+				<option value="">None</option>
+				<option value="wave">Wave</option>
+				<option value="wave2">Wave2</option>
+				<option value="shake">Shake</option>
+				<option value="scroll">Scroll</option>
+				<option value="slide">Slide</option>
+			</select>
+		</label>
+		<p>Flash effects alternate colors rapidly. Choose Default and None to restore the original clock.</p>
+		<script>
+			function connectElgatoStreamDeckSocket(port, context, event, info, actionInfo) {
+				const zone = document.getElementById("timeZone");
+				updateZones(zone, Date.now());
+				zone.onfocus = () => updateZones(zone, Date.now());
+				const socket = new WebSocket("ws://127.0.0.1:" + port);
+				const fields = document.querySelectorAll("select");
+				let settings = JSON.parse(actionInfo).payload.settings;
+				function display() {
+					for (const field of fields) {
+						field.value = settings[field.id] ?? "";
+						if (field.selectedIndex < 0) field.selectedIndex = 0;
+					}
+				}
 				display();
-			};
-			document.onchange = ({ target }) => {
-				settings[target.id] = target.value;
-				socket.send(JSON.stringify({ event: "setSettings", context, payload: settings }));
-			};
-		}
-	</script>
-</body>
+				socket.onopen = () => {
+					socket.send(JSON.stringify({ event, uuid: context }));
+					for (const field of fields) field.disabled = false;
+				};
+				socket.onmessage = ({ data }) => {
+					const message = JSON.parse(data);
+					if (message.event !== "didReceiveSettings") return;
+					settings = message.payload.settings;
+					display();
+				};
+				document.onchange = ({ target }) => {
+					settings[target.id] = target.value;
+					socket.send(JSON.stringify({ event: "setSettings", context, payload: settings }));
+				};
+			}
+		</script>
+	</body>
 </html>
