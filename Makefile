@@ -6,7 +6,7 @@ ifeq ($(CI), yes)
 	PRE_COMMIT_OPTS = --show-diff-on-failure --verbose
 endif
 
-.PHONY: help build fix fix.md fix.prettier lint.prettier lint fix.eslint pack run.pre-commit setup setup.npm setup.poetry setup.pre-commit spellcheck test watch
+.PHONY: help build fix fix.md fix.oxfmt lint.oxfmt lint fix.eslint pack run.pre-commit setup setup.npm setup.poetry setup.pre-commit spellcheck test watch
 
 help: ## show this message
 	@awk \
@@ -16,15 +16,15 @@ help: ## show this message
 build: ## build the project for testing
 	@npm run build
 
-fix: fix.eslint fix.prettier run.pre-commit ## run all automatic fixes
+fix: fix.eslint fix.oxfmt run.pre-commit ## run all automatic fixes
 
 fix.md: ## automatically fix markdown files
 	@poetry run pre-commit run mdformat --all-files
 
-fix.prettier: ## format JavaScript, TypeScript and HTML
+fix.oxfmt: ## format JavaScript, TypeScript and HTML
 	@npm run format
 
-lint.prettier: ## check formatting without modifying files
+lint.oxfmt: ## check formatting without modifying files
 	@npm run format:check
 
 lint: ## lint JavaScript, TypeScript and HTML

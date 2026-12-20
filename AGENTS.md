@@ -9,11 +9,11 @@ This project is a Stream Deck plugin built with [`@elgato/streamdeck`](https://g
 - `make build` builds the plugin for testing.
 - `make watch` links the plugin and rebuilds it when files change.
 - `make test` runs the Node.js tests.
-- `make fix.prettier` formats JavaScript, TypeScript and HTML with Prettier.
-- `make lint.prettier` checks formatting without changing files.
+- `make fix.oxfmt` formats JavaScript, TypeScript and HTML with Oxfmt.
+- `make lint.oxfmt` checks formatting without changing files.
 - `make lint` checks JavaScript, TypeScript and inline scripts with ESLint and validates HTML with HTML-Validate.
 - `make fix.eslint` applies available ESLint and HTML-Validate fixes.
-- `make fix` runs `make fix.eslint`, `make fix.prettier` and `make run.pre-commit` in sequence.
+- `make fix` runs `make fix.eslint`, `make fix.oxfmt` and `make run.pre-commit` in sequence.
 - `make run.pre-commit` runs the configured pre-commit hooks on all files.
 - `make fix.md` formats Markdown with mdformat.
 - `make spellcheck` runs cspell.
