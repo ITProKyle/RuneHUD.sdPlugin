@@ -2,11 +2,12 @@ import commonjs from "@rollup/plugin-commonjs";
 import nodeResolve from "@rollup/plugin-node-resolve";
 import terser from "@rollup/plugin-terser";
 import typescript from "@rollup/plugin-typescript";
+import { globSync, readFileSync } from "node:fs";
 import path from "node:path";
 import url from "node:url";
 
 const isWatching = !!process.env.ROLLUP_WATCH;
-const sdPlugin = "sh.finley.kyle.runescape.sdPlugin";
+const sdPlugin = "sh.finley.kyle.runehud.sdPlugin";
 
 /**
  * @type {import('rollup').RollupOptions}
@@ -24,7 +25,11 @@ const config = {
 		{
 			name: "watch-externals",
 			buildStart: function () {
+				if (!isWatching) return;
 				this.addWatchFile(`${sdPlugin}/manifest.json`);
+				for (const asset of globSync(`${sdPlugin}/{imgs,ui}/**/*.{svg,png,html,css,js,json}`)) {
+					this.addWatchFile(asset);
+				}
 			},
 		},
 		typescript({
@@ -38,8 +43,10 @@ const config = {
 		commonjs(),
 		!isWatching && terser(),
 		{
-			name: "emit-module-package-file",
+			name: "emit-plugin-files",
 			generateBundle() {
+				const zones = readFileSync(`${sdPlugin}/ui/zones.json`, "utf8");
+				this.emitFile({ fileName: "zones.js", source: `const clockZones = ${zones};`, type: "asset" });
 				this.emitFile({ fileName: "package.json", source: `{ "type": "module" }`, type: "asset" });
 			}
 		}

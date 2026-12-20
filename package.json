@@ -15,12 +15,14 @@
     "tslib": "^2.6.2",
     "typescript": "^5.2.2"
   },
+  "name": "runehud.sdplugin",
   "scripts": {
     "build": "rollup -c",
     "marketplace": "node scripts/marketplace.mjs",
-    "pack": "streamdeck pack sh.finley.kyle.runescape.sdPlugin --force --output dist/",
+    "pack": "streamdeck pack sh.finley.kyle.runehud.sdPlugin --force --output dist/",
+    "prewatch": "streamdeck link sh.finley.kyle.runehud.sdPlugin",
     "test": "node --test test/*.test.mjs",
-    "watch": "rollup -c -w --watch.onEnd=\"streamdeck restart sh.finley.kyle.runescape\""
+    "watch": "rollup -c -w --watch.onEnd=\"streamdeck restart sh.finley.kyle.runehud\""
   },
   "type": "module"
 }

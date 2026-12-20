@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+  <rect width="144" height="144" fill="#211910"/>
+  <path d="M0 103H144V144H0Z" fill="#503019"/>
+  <path transform="translate(32 12) scale(4)" fill="#ffdb80" d="M10 0 14 8 10 20 6 8ZM1 4 5 7 8 17 3 11ZM19 4 15 7 12 17 17 11Z"/>
+  <path fill="#fff4b9" d="M72 12V92L56 44Z"/>
+  <text x="72" y="127" fill="#ffdb80" font-family="RuneScape UF, Georgia" font-weight="bold" font-size="16" text-anchor="middle">Voice of Seren</text>
+</svg>

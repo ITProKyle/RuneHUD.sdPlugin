@@ -1,0 +1,66 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Actions": [
+        {
+            "Controllers": [
+                "Keypad"
+            ],
+            "Icon": "imgs/actions/seren/icon",
+            "Name": "Voice of Seren",
+            "PropertyInspectorPath": "ui/voice-of-seren.html",
+            "States": [
+                {
+                    "Image": "imgs/actions/seren/key",
+                    "ShowTitle": false
+                }
+            ],
+            "Tooltip": "Shows the two Prifddinas clans receiving the Voice of Seren bonus, using the same reports as the RuneScape Wiki. Refreshes hourly or when pressed. If the current hour is unreported, LAST shows the previous pair and when they were active in UTC.",
+            "UUID": "sh.finley.kyle.runehud.voice-of-seren"
+        },
+        {
+            "Controllers": [
+                "Keypad"
+            ],
+            "Icon": "imgs/actions/clock/icon",
+            "Name": "Clock",
+            "PropertyInspectorPath": "ui/game-clock.html",
+            "States": [
+                {
+                    "Image": "imgs/actions/clock/key",
+                    "ShowTitle": false
+                }
+            ],
+            "Tooltip": "Shows Gielinor game time (UTC) by default or the local time in a selected region. Add the classic chat effects players have used for decades to sell items in Varrock, Falador Park and the Grand Exchange.",
+            "UUID": "sh.finley.kyle.runehud.game-clock"
+        }
+    ],
+    "Author": "Kyle Finley",
+    "Category": "RuneHUD",
+    "CategoryIcon": "imgs/plugin/category-icon",
+    "CodePath": "bin/plugin.js",
+    "Description": "Stream Deck plugin for RuneScape.",
+    "Icon": "imgs/plugin/marketplace",
+    "Name": "RuneHUD",
+    "Nodejs": {
+        "Debug": "enabled",
+        "Version": "24"
+    },
+    "OS": [
+        {
+            "MinimumVersion": "12",
+            "Platform": "mac"
+        },
+        {
+            "MinimumVersion": "10",
+            "Platform": "windows"
+        }
+    ],
+    "SDKVersion": 3,
+    "Software": {
+        "MinimumVersion": "7.1"
+    },
+    "SupportURL": "https://github.com/ITProKyle/RuneHUD.sdPlugin/issues",
+    "URL": "https://github.com/ITProKyle/RuneHUD.sdPlugin",
+    "UUID": "sh.finley.kyle.runehud",
+    "Version": "0.1.0.0"
+}

@@ -1,0 +1,1804 @@
+{
+    "Africa/Abidjan": {
+        "+0000": "GMT",
+        "country": "ci"
+    },
+    "Africa/Accra": {
+        "+0000": "GMT",
+        "country": "gh"
+    },
+    "Africa/Addis_Ababa": {
+        "+0300": "EAT",
+        "country": "et"
+    },
+    "Africa/Algiers": {
+        "+0100": "CET",
+        "country": "dz"
+    },
+    "Africa/Asmara": {
+        "+0300": "EAT",
+        "country": "er"
+    },
+    "Africa/Bamako": {
+        "+0000": "GMT",
+        "country": "ml"
+    },
+    "Africa/Bangui": {
+        "+0100": "WAT",
+        "country": "cf"
+    },
+    "Africa/Banjul": {
+        "+0000": "GMT",
+        "country": "gm"
+    },
+    "Africa/Bissau": {
+        "+0000": "GMT",
+        "country": "gw"
+    },
+    "Africa/Blantyre": {
+        "+0200": "CAT",
+        "country": "mw"
+    },
+    "Africa/Brazzaville": {
+        "+0100": "WAT",
+        "country": "cg"
+    },
+    "Africa/Bujumbura": {
+        "+0200": "CAT",
+        "country": "bi"
+    },
+    "Africa/Cairo": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "eg"
+    },
+    "Africa/Casablanca": {
+        "+0000": "+00",
+        "+0100": "+01",
+        "country": "ma"
+    },
+    "Africa/Ceuta": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "es"
+    },
+    "Africa/Conakry": {
+        "+0000": "GMT",
+        "country": "gn"
+    },
+    "Africa/Dakar": {
+        "+0000": "GMT",
+        "country": "sn"
+    },
+    "Africa/Dar_es_Salaam": {
+        "+0300": "EAT",
+        "country": "tz"
+    },
+    "Africa/Djibouti": {
+        "+0300": "EAT",
+        "country": "dj"
+    },
+    "Africa/Douala": {
+        "+0100": "WAT",
+        "country": "cm"
+    },
+    "Africa/El_Aaiun": {
+        "+0000": "+00",
+        "+0100": "+01",
+        "country": "eh"
+    },
+    "Africa/Freetown": {
+        "+0000": "GMT",
+        "country": "sl"
+    },
+    "Africa/Gaborone": {
+        "+0200": "CAT",
+        "country": "bw"
+    },
+    "Africa/Harare": {
+        "+0200": "CAT",
+        "country": "zw"
+    },
+    "Africa/Johannesburg": {
+        "+0200": "SAST",
+        "country": "za"
+    },
+    "Africa/Juba": {
+        "+0200": "CAT",
+        "country": "ss"
+    },
+    "Africa/Kampala": {
+        "+0300": "EAT",
+        "country": "ug"
+    },
+    "Africa/Khartoum": {
+        "+0200": "CAT",
+        "country": "sd"
+    },
+    "Africa/Kigali": {
+        "+0200": "CAT",
+        "country": "rw"
+    },
+    "Africa/Kinshasa": {
+        "+0100": "WAT",
+        "country": "cd"
+    },
+    "Africa/Lagos": {
+        "+0100": "WAT",
+        "country": "ng"
+    },
+    "Africa/Libreville": {
+        "+0100": "WAT",
+        "country": "ga"
+    },
+    "Africa/Lome": {
+        "+0000": "GMT",
+        "country": "tg"
+    },
+    "Africa/Luanda": {
+        "+0100": "WAT",
+        "country": "ao"
+    },
+    "Africa/Lubumbashi": {
+        "+0200": "CAT",
+        "country": "cd"
+    },
+    "Africa/Lusaka": {
+        "+0200": "CAT",
+        "country": "zm"
+    },
+    "Africa/Malabo": {
+        "+0100": "WAT",
+        "country": "gq"
+    },
+    "Africa/Maputo": {
+        "+0200": "CAT",
+        "country": "mz"
+    },
+    "Africa/Maseru": {
+        "+0200": "SAST",
+        "country": "ls"
+    },
+    "Africa/Mbabane": {
+        "+0200": "SAST",
+        "country": "sz"
+    },
+    "Africa/Mogadishu": {
+        "+0300": "EAT",
+        "country": "so"
+    },
+    "Africa/Monrovia": {
+        "+0000": "GMT",
+        "country": "lr"
+    },
+    "Africa/Nairobi": {
+        "+0300": "EAT",
+        "country": "ke"
+    },
+    "Africa/Ndjamena": {
+        "+0100": "WAT",
+        "country": "td"
+    },
+    "Africa/Niamey": {
+        "+0100": "WAT",
+        "country": "ne"
+    },
+    "Africa/Nouakchott": {
+        "+0000": "GMT",
+        "country": "mr"
+    },
+    "Africa/Ouagadougou": {
+        "+0000": "GMT",
+        "country": "bf"
+    },
+    "Africa/Porto-Novo": {
+        "+0100": "WAT",
+        "country": "bj"
+    },
+    "Africa/Sao_Tome": {
+        "+0000": "GMT",
+        "country": "st"
+    },
+    "Africa/Tripoli": {
+        "+0200": "EET",
+        "country": "ly"
+    },
+    "Africa/Tunis": {
+        "+0100": "CET",
+        "country": "tn"
+    },
+    "Africa/Windhoek": {
+        "+0200": "CAT",
+        "country": "na"
+    },
+    "America/Adak": {
+        "-0900": "HDT",
+        "-1000": "HST",
+        "country": "us"
+    },
+    "America/Anchorage": {
+        "-0800": "AKDT",
+        "-0900": "AKST",
+        "country": "us"
+    },
+    "America/Anguilla": {
+        "-0400": "AST",
+        "country": "ai"
+    },
+    "America/Antigua": {
+        "-0400": "AST",
+        "country": "ag"
+    },
+    "America/Araguaina": {
+        "-0300": "-03",
+        "country": "br"
+    },
+    "America/Argentina/Buenos_Aires": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/Catamarca": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/Cordoba": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/Jujuy": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/La_Rioja": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/Mendoza": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/Rio_Gallegos": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/Salta": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/San_Juan": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/San_Luis": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/Tucuman": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Argentina/Ushuaia": {
+        "-0300": "-03",
+        "country": "ar"
+    },
+    "America/Aruba": {
+        "-0400": "AST",
+        "country": "aw"
+    },
+    "America/Asuncion": {
+        "-0300": "-03",
+        "country": "py"
+    },
+    "America/Atikokan": {
+        "-0500": "EST",
+        "country": "ca"
+    },
+    "America/Bahia": {
+        "-0300": "-03",
+        "country": "br"
+    },
+    "America/Bahia_Banderas": {
+        "-0600": "CST",
+        "country": "mx"
+    },
+    "America/Barbados": {
+        "-0400": "AST",
+        "country": "bb"
+    },
+    "America/Belem": {
+        "-0300": "-03",
+        "country": "br"
+    },
+    "America/Belize": {
+        "-0600": "CST",
+        "country": "bz"
+    },
+    "America/Blanc-Sablon": {
+        "-0400": "AST",
+        "country": "ca"
+    },
+    "America/Boa_Vista": {
+        "-0400": "-04",
+        "country": "br"
+    },
+    "America/Bogota": {
+        "-0500": "-05",
+        "country": "co"
+    },
+    "America/Boise": {
+        "-0600": "MDT",
+        "-0700": "MST",
+        "country": "us"
+    },
+    "America/Cambridge_Bay": {
+        "-0600": "MDT",
+        "-0700": "MST",
+        "country": "ca"
+    },
+    "America/Campo_Grande": {
+        "-0400": "-04",
+        "country": "br"
+    },
+    "America/Cancun": {
+        "-0500": "EST",
+        "country": "mx"
+    },
+    "America/Caracas": {
+        "-0400": "-04",
+        "country": "ve"
+    },
+    "America/Cayenne": {
+        "-0300": "-03",
+        "country": "gf"
+    },
+    "America/Cayman": {
+        "-0500": "EST",
+        "country": "ky"
+    },
+    "America/Chicago": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "us"
+    },
+    "America/Chihuahua": {
+        "-0600": "CST",
+        "country": "mx"
+    },
+    "America/Ciudad_Juarez": {
+        "-0600": "MDT",
+        "-0700": "MST",
+        "country": "mx"
+    },
+    "America/Costa_Rica": {
+        "-0600": "CST",
+        "country": "cr"
+    },
+    "America/Coyhaique": {
+        "-0300": "-03",
+        "country": "cl"
+    },
+    "America/Creston": {
+        "-0700": "MST",
+        "country": "ca"
+    },
+    "America/Cuiaba": {
+        "-0400": "-04",
+        "country": "br"
+    },
+    "America/Curacao": {
+        "-0400": "AST",
+        "country": "cw"
+    },
+    "America/Danmarkshavn": {
+        "+0000": "GMT",
+        "country": "gl"
+    },
+    "America/Dawson": {
+        "-0700": "MST",
+        "country": "ca"
+    },
+    "America/Dawson_Creek": {
+        "-0700": "MST",
+        "country": "ca"
+    },
+    "America/Denver": {
+        "-0600": "MDT",
+        "-0700": "MST",
+        "country": "us"
+    },
+    "America/Detroit": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Dominica": {
+        "-0400": "AST",
+        "country": "dm"
+    },
+    "America/Edmonton": {
+        "-0600": "CST",
+        "-0700": "MST",
+        "country": "ca"
+    },
+    "America/Eirunepe": {
+        "-0500": "-05",
+        "country": "br"
+    },
+    "America/El_Salvador": {
+        "-0600": "CST",
+        "country": "sv"
+    },
+    "America/Fort_Nelson": {
+        "-0700": "MST",
+        "country": "ca"
+    },
+    "America/Fortaleza": {
+        "-0300": "-03",
+        "country": "br"
+    },
+    "America/Glace_Bay": {
+        "-0300": "ADT",
+        "-0400": "AST",
+        "country": "ca"
+    },
+    "America/Goose_Bay": {
+        "-0300": "ADT",
+        "-0400": "AST",
+        "country": "ca"
+    },
+    "America/Grand_Turk": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "tc"
+    },
+    "America/Grenada": {
+        "-0400": "AST",
+        "country": "gd"
+    },
+    "America/Guadeloupe": {
+        "-0400": "AST",
+        "country": "gp"
+    },
+    "America/Guatemala": {
+        "-0600": "CST",
+        "country": "gt"
+    },
+    "America/Guayaquil": {
+        "-0500": "-05",
+        "country": "ec"
+    },
+    "America/Guyana": {
+        "-0400": "-04",
+        "country": "gy"
+    },
+    "America/Halifax": {
+        "-0300": "ADT",
+        "-0400": "AST",
+        "country": "ca"
+    },
+    "America/Havana": {
+        "-0400": "CDT",
+        "-0500": "CST",
+        "country": "cu"
+    },
+    "America/Hermosillo": {
+        "-0700": "MST",
+        "country": "mx"
+    },
+    "America/Indiana/Indianapolis": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Indiana/Knox": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "us"
+    },
+    "America/Indiana/Marengo": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Indiana/Petersburg": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Indiana/Tell_City": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "us"
+    },
+    "America/Indiana/Vevay": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Indiana/Vincennes": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Indiana/Winamac": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Inuvik": {
+        "-0600": "CST",
+        "-0700": "MST",
+        "country": "ca"
+    },
+    "America/Iqaluit": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "ca"
+    },
+    "America/Jamaica": {
+        "-0500": "EST",
+        "country": "jm"
+    },
+    "America/Juneau": {
+        "-0800": "AKDT",
+        "-0900": "AKST",
+        "country": "us"
+    },
+    "America/Kentucky/Louisville": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Kentucky/Monticello": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Kralendijk": {
+        "-0400": "AST",
+        "country": "bq"
+    },
+    "America/La_Paz": {
+        "-0400": "-04",
+        "country": "bo"
+    },
+    "America/Lima": {
+        "-0500": "-05",
+        "country": "pe"
+    },
+    "America/Los_Angeles": {
+        "-0700": "PDT",
+        "-0800": "PST",
+        "country": "us"
+    },
+    "America/Lower_Princes": {
+        "-0400": "AST",
+        "country": "sx"
+    },
+    "America/Maceio": {
+        "-0300": "-03",
+        "country": "br"
+    },
+    "America/Managua": {
+        "-0600": "CST",
+        "country": "ni"
+    },
+    "America/Manaus": {
+        "-0400": "-04",
+        "country": "br"
+    },
+    "America/Marigot": {
+        "-0400": "AST",
+        "country": "mf"
+    },
+    "America/Martinique": {
+        "-0400": "AST",
+        "country": "mq"
+    },
+    "America/Matamoros": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "mx"
+    },
+    "America/Mazatlan": {
+        "-0700": "MST",
+        "country": "mx"
+    },
+    "America/Menominee": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "us"
+    },
+    "America/Merida": {
+        "-0600": "CST",
+        "country": "mx"
+    },
+    "America/Metlakatla": {
+        "-0800": "AKDT",
+        "-0900": "AKST",
+        "country": "us"
+    },
+    "America/Mexico_City": {
+        "-0600": "CST",
+        "country": "mx"
+    },
+    "America/Miquelon": {
+        "-0200": "-02",
+        "-0300": "-03",
+        "country": "pm"
+    },
+    "America/Moncton": {
+        "-0300": "ADT",
+        "-0400": "AST",
+        "country": "ca"
+    },
+    "America/Monterrey": {
+        "-0600": "CST",
+        "country": "mx"
+    },
+    "America/Montevideo": {
+        "-0300": "-03",
+        "country": "uy"
+    },
+    "America/Montserrat": {
+        "-0400": "AST",
+        "country": "ms"
+    },
+    "America/Nassau": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "bs"
+    },
+    "America/New_York": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "us"
+    },
+    "America/Nome": {
+        "-0800": "AKDT",
+        "-0900": "AKST",
+        "country": "us"
+    },
+    "America/Noronha": {
+        "-0200": "-02",
+        "country": "br"
+    },
+    "America/North_Dakota/Beulah": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "us"
+    },
+    "America/North_Dakota/Center": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "us"
+    },
+    "America/North_Dakota/New_Salem": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "us"
+    },
+    "America/Nuuk": {
+        "-0100": "-01",
+        "-0200": "-02",
+        "country": "gl"
+    },
+    "America/Ojinaga": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "mx"
+    },
+    "America/Panama": {
+        "-0500": "EST",
+        "country": "pa"
+    },
+    "America/Paramaribo": {
+        "-0300": "-03",
+        "country": "sr"
+    },
+    "America/Phoenix": {
+        "-0700": "MST",
+        "country": "us"
+    },
+    "America/Port-au-Prince": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "ht"
+    },
+    "America/Port_of_Spain": {
+        "-0400": "AST",
+        "country": "tt"
+    },
+    "America/Porto_Velho": {
+        "-0400": "-04",
+        "country": "br"
+    },
+    "America/Puerto_Rico": {
+        "-0400": "AST",
+        "country": "pr"
+    },
+    "America/Punta_Arenas": {
+        "-0300": "-03",
+        "country": "cl"
+    },
+    "America/Rankin_Inlet": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "ca"
+    },
+    "America/Recife": {
+        "-0300": "-03",
+        "country": "br"
+    },
+    "America/Regina": {
+        "-0600": "CST",
+        "country": "ca"
+    },
+    "America/Resolute": {
+        "-0500": "CDT",
+        "-0600": "CST",
+        "country": "ca"
+    },
+    "America/Rio_Branco": {
+        "-0500": "-05",
+        "country": "br"
+    },
+    "America/Santarem": {
+        "-0300": "-03",
+        "country": "br"
+    },
+    "America/Santiago": {
+        "-0300": "-03",
+        "-0400": "-04",
+        "country": "cl"
+    },
+    "America/Santo_Domingo": {
+        "-0400": "AST",
+        "country": "do"
+    },
+    "America/Sao_Paulo": {
+        "-0300": "-03",
+        "country": "br"
+    },
+    "America/Scoresbysund": {
+        "-0100": "-01",
+        "-0200": "-02",
+        "country": "gl"
+    },
+    "America/Sitka": {
+        "-0800": "AKDT",
+        "-0900": "AKST",
+        "country": "us"
+    },
+    "America/St_Barthelemy": {
+        "-0400": "AST",
+        "country": "bl"
+    },
+    "America/St_Johns": {
+        "-0230": "NDT",
+        "-0330": "NST",
+        "country": "ca"
+    },
+    "America/St_Kitts": {
+        "-0400": "AST",
+        "country": "kn"
+    },
+    "America/St_Lucia": {
+        "-0400": "AST",
+        "country": "lc"
+    },
+    "America/St_Thomas": {
+        "-0400": "AST",
+        "country": "vi"
+    },
+    "America/St_Vincent": {
+        "-0400": "AST",
+        "country": "vc"
+    },
+    "America/Swift_Current": {
+        "-0600": "CST",
+        "country": "ca"
+    },
+    "America/Tegucigalpa": {
+        "-0600": "CST",
+        "country": "hn"
+    },
+    "America/Thule": {
+        "-0300": "ADT",
+        "-0400": "AST",
+        "country": "gl"
+    },
+    "America/Tijuana": {
+        "-0700": "PDT",
+        "-0800": "PST",
+        "country": "mx"
+    },
+    "America/Toronto": {
+        "-0400": "EDT",
+        "-0500": "EST",
+        "country": "ca"
+    },
+    "America/Tortola": {
+        "-0400": "AST",
+        "country": "vg"
+    },
+    "America/Vancouver": {
+        "-0700": "MST",
+        "-0800": "PST",
+        "country": "ca"
+    },
+    "America/Whitehorse": {
+        "-0700": "MST",
+        "country": "ca"
+    },
+    "America/Winnipeg": {
+        "-0500": "EST",
+        "-0600": "CST",
+        "country": "ca"
+    },
+    "America/Yakutat": {
+        "-0800": "AKDT",
+        "-0900": "AKST",
+        "country": "us"
+    },
+    "Antarctica/Casey": {
+        "+0800": "+08",
+        "country": "aq"
+    },
+    "Antarctica/Davis": {
+        "+0700": "+07",
+        "country": "aq"
+    },
+    "Antarctica/DumontDUrville": {
+        "+1000": "+10",
+        "country": "aq"
+    },
+    "Antarctica/Macquarie": {
+        "+1000": "AEST",
+        "+1100": "AEDT",
+        "country": "au"
+    },
+    "Antarctica/Mawson": {
+        "+0500": "+05",
+        "country": "aq"
+    },
+    "Antarctica/McMurdo": {
+        "+1200": "NZST",
+        "+1300": "NZDT",
+        "country": "aq"
+    },
+    "Antarctica/Palmer": {
+        "-0300": "-03",
+        "country": "aq"
+    },
+    "Antarctica/Rothera": {
+        "-0300": "-03",
+        "country": "aq"
+    },
+    "Antarctica/Syowa": {
+        "+0300": "+03",
+        "country": "aq"
+    },
+    "Antarctica/Troll": {
+        "+0000": "+00",
+        "+0200": "+02",
+        "country": "aq"
+    },
+    "Antarctica/Vostok": {
+        "+0500": "+05",
+        "country": "aq"
+    },
+    "Arctic/Longyearbyen": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "sj"
+    },
+    "Asia/Aden": {
+        "+0300": "+03",
+        "country": "ye"
+    },
+    "Asia/Almaty": {
+        "+0500": "+05",
+        "country": "kz"
+    },
+    "Asia/Amman": {
+        "+0300": "+03",
+        "country": "jo"
+    },
+    "Asia/Anadyr": {
+        "+1200": "+12",
+        "country": "ru"
+    },
+    "Asia/Aqtau": {
+        "+0500": "+05",
+        "country": "kz"
+    },
+    "Asia/Aqtobe": {
+        "+0500": "+05",
+        "country": "kz"
+    },
+    "Asia/Ashgabat": {
+        "+0500": "+05",
+        "country": "tm"
+    },
+    "Asia/Atyrau": {
+        "+0500": "+05",
+        "country": "kz"
+    },
+    "Asia/Baghdad": {
+        "+0300": "+03",
+        "country": "iq"
+    },
+    "Asia/Bahrain": {
+        "+0300": "+03",
+        "country": "bh"
+    },
+    "Asia/Baku": {
+        "+0400": "+04",
+        "country": "az"
+    },
+    "Asia/Bangkok": {
+        "+0700": "+07",
+        "country": "th"
+    },
+    "Asia/Barnaul": {
+        "+0700": "+07",
+        "country": "ru"
+    },
+    "Asia/Beirut": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "lb"
+    },
+    "Asia/Bishkek": {
+        "+0600": "+06",
+        "country": "kg"
+    },
+    "Asia/Brunei": {
+        "+0800": "+08",
+        "country": "bn"
+    },
+    "Asia/Chita": {
+        "+0900": "+09",
+        "country": "ru"
+    },
+    "Asia/Colombo": {
+        "+0530": "+0530",
+        "country": "lk"
+    },
+    "Asia/Damascus": {
+        "+0300": "+03",
+        "country": "sy"
+    },
+    "Asia/Dhaka": {
+        "+0600": "+06",
+        "country": "bd"
+    },
+    "Asia/Dili": {
+        "+0900": "+09",
+        "country": "tl"
+    },
+    "Asia/Dubai": {
+        "+0400": "+04",
+        "country": "ae"
+    },
+    "Asia/Dushanbe": {
+        "+0500": "+05",
+        "country": "tj"
+    },
+    "Asia/Famagusta": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "cy"
+    },
+    "Asia/Gaza": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "ps"
+    },
+    "Asia/Hebron": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "ps"
+    },
+    "Asia/Ho_Chi_Minh": {
+        "+0700": "+07",
+        "country": "vn"
+    },
+    "Asia/Hong_Kong": {
+        "+0800": "HKT",
+        "country": "hk"
+    },
+    "Asia/Hovd": {
+        "+0700": "+07",
+        "country": "mn"
+    },
+    "Asia/Irkutsk": {
+        "+0800": "+08",
+        "country": "ru"
+    },
+    "Asia/Jakarta": {
+        "+0700": "WIB",
+        "country": "id"
+    },
+    "Asia/Jayapura": {
+        "+0900": "WIT",
+        "country": "id"
+    },
+    "Asia/Jerusalem": {
+        "+0200": "IST",
+        "+0300": "IDT",
+        "country": "il"
+    },
+    "Asia/Kabul": {
+        "+0430": "+0430",
+        "country": "af"
+    },
+    "Asia/Kamchatka": {
+        "+1200": "+12",
+        "country": "ru"
+    },
+    "Asia/Karachi": {
+        "+0500": "PKT",
+        "country": "pk"
+    },
+    "Asia/Kathmandu": {
+        "+0545": "+0545",
+        "country": "np"
+    },
+    "Asia/Khandyga": {
+        "+0900": "+09",
+        "country": "ru"
+    },
+    "Asia/Kolkata": {
+        "+0530": "IST",
+        "country": "in"
+    },
+    "Asia/Krasnoyarsk": {
+        "+0700": "+07",
+        "country": "ru"
+    },
+    "Asia/Kuala_Lumpur": {
+        "+0800": "+08",
+        "country": "my"
+    },
+    "Asia/Kuching": {
+        "+0800": "+08",
+        "country": "my"
+    },
+    "Asia/Kuwait": {
+        "+0300": "+03",
+        "country": "kw"
+    },
+    "Asia/Macau": {
+        "+0800": "CST",
+        "country": "mo"
+    },
+    "Asia/Magadan": {
+        "+1100": "+11",
+        "country": "ru"
+    },
+    "Asia/Makassar": {
+        "+0800": "WITA",
+        "country": "id"
+    },
+    "Asia/Manila": {
+        "+0800": "PST",
+        "country": "ph"
+    },
+    "Asia/Muscat": {
+        "+0400": "+04",
+        "country": "om"
+    },
+    "Asia/Nicosia": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "cy"
+    },
+    "Asia/Novokuznetsk": {
+        "+0700": "+07",
+        "country": "ru"
+    },
+    "Asia/Novosibirsk": {
+        "+0700": "+07",
+        "country": "ru"
+    },
+    "Asia/Omsk": {
+        "+0600": "+06",
+        "country": "ru"
+    },
+    "Asia/Oral": {
+        "+0500": "+05",
+        "country": "kz"
+    },
+    "Asia/Phnom_Penh": {
+        "+0700": "+07",
+        "country": "kh"
+    },
+    "Asia/Pontianak": {
+        "+0700": "WIB",
+        "country": "id"
+    },
+    "Asia/Pyongyang": {
+        "+0900": "KST",
+        "country": "kp"
+    },
+    "Asia/Qatar": {
+        "+0300": "+03",
+        "country": "qa"
+    },
+    "Asia/Qostanay": {
+        "+0500": "+05",
+        "country": "kz"
+    },
+    "Asia/Qyzylorda": {
+        "+0500": "+05",
+        "country": "kz"
+    },
+    "Asia/Riyadh": {
+        "+0300": "+03",
+        "country": "sa"
+    },
+    "Asia/Sakhalin": {
+        "+1100": "+11",
+        "country": "ru"
+    },
+    "Asia/Samarkand": {
+        "+0500": "+05",
+        "country": "uz"
+    },
+    "Asia/Seoul": {
+        "+0900": "KST",
+        "country": "kr"
+    },
+    "Asia/Shanghai": {
+        "+0800": "CST",
+        "country": "cn"
+    },
+    "Asia/Singapore": {
+        "+0800": "+08",
+        "country": "sg"
+    },
+    "Asia/Srednekolymsk": {
+        "+1100": "+11",
+        "country": "ru"
+    },
+    "Asia/Taipei": {
+        "+0800": "CST",
+        "country": "tw"
+    },
+    "Asia/Tashkent": {
+        "+0500": "+05",
+        "country": "uz"
+    },
+    "Asia/Tbilisi": {
+        "+0400": "+04",
+        "country": "ge"
+    },
+    "Asia/Tehran": {
+        "+0330": "+0330",
+        "country": "ir"
+    },
+    "Asia/Thimphu": {
+        "+0600": "+06",
+        "country": "bt"
+    },
+    "Asia/Tokyo": {
+        "+0900": "JST",
+        "country": "jp"
+    },
+    "Asia/Tomsk": {
+        "+0700": "+07",
+        "country": "ru"
+    },
+    "Asia/Ulaanbaatar": {
+        "+0800": "+08",
+        "country": "mn"
+    },
+    "Asia/Urumqi": {
+        "+0600": "+06",
+        "country": "cn"
+    },
+    "Asia/Ust-Nera": {
+        "+1000": "+10",
+        "country": "ru"
+    },
+    "Asia/Vientiane": {
+        "+0700": "+07",
+        "country": "la"
+    },
+    "Asia/Vladivostok": {
+        "+1000": "+10",
+        "country": "ru"
+    },
+    "Asia/Yakutsk": {
+        "+0900": "+09",
+        "country": "ru"
+    },
+    "Asia/Yangon": {
+        "+0630": "+0630",
+        "country": "mm"
+    },
+    "Asia/Yekaterinburg": {
+        "+0500": "+05",
+        "country": "ru"
+    },
+    "Asia/Yerevan": {
+        "+0400": "+04",
+        "country": "am"
+    },
+    "Atlantic/Azores": {
+        "+0000": "+00",
+        "-0100": "-01",
+        "country": "pt"
+    },
+    "Atlantic/Bermuda": {
+        "-0300": "ADT",
+        "-0400": "AST",
+        "country": "bm"
+    },
+    "Atlantic/Canary": {
+        "+0000": "WET",
+        "+0100": "WEST",
+        "country": "es"
+    },
+    "Atlantic/Cape_Verde": {
+        "-0100": "-01",
+        "country": "cv"
+    },
+    "Atlantic/Faroe": {
+        "+0000": "WET",
+        "+0100": "WEST",
+        "country": "fo"
+    },
+    "Atlantic/Madeira": {
+        "+0000": "WET",
+        "+0100": "WEST",
+        "country": "pt"
+    },
+    "Atlantic/Reykjavik": {
+        "+0000": "GMT",
+        "country": "is"
+    },
+    "Atlantic/South_Georgia": {
+        "-0200": "-02",
+        "country": "gs"
+    },
+    "Atlantic/St_Helena": {
+        "+0000": "GMT",
+        "country": "sh"
+    },
+    "Atlantic/Stanley": {
+        "-0300": "-03",
+        "country": "fk"
+    },
+    "Australia/Adelaide": {
+        "+0930": "ACST",
+        "+1030": "ACDT",
+        "country": "au"
+    },
+    "Australia/Brisbane": {
+        "+1000": "AEST",
+        "country": "au"
+    },
+    "Australia/Broken_Hill": {
+        "+0930": "ACST",
+        "+1030": "ACDT",
+        "country": "au"
+    },
+    "Australia/Darwin": {
+        "+0930": "ACST",
+        "country": "au"
+    },
+    "Australia/Eucla": {
+        "+0845": "+0845",
+        "country": "au"
+    },
+    "Australia/Hobart": {
+        "+1000": "AEST",
+        "+1100": "AEDT",
+        "country": "au"
+    },
+    "Australia/Lindeman": {
+        "+1000": "AEST",
+        "country": "au"
+    },
+    "Australia/Lord_Howe": {
+        "+1030": "+1030",
+        "+1100": "+11",
+        "country": "au"
+    },
+    "Australia/Melbourne": {
+        "+1000": "AEST",
+        "+1100": "AEDT",
+        "country": "au"
+    },
+    "Australia/Perth": {
+        "+0800": "AWST",
+        "country": "au"
+    },
+    "Australia/Sydney": {
+        "+1000": "AEST",
+        "+1100": "AEDT",
+        "country": "au"
+    },
+    "Europe/Amsterdam": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "nl"
+    },
+    "Europe/Andorra": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "ad"
+    },
+    "Europe/Astrakhan": {
+        "+0400": "+04",
+        "country": "ru"
+    },
+    "Europe/Athens": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "gr"
+    },
+    "Europe/Belgrade": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "rs"
+    },
+    "Europe/Berlin": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "de"
+    },
+    "Europe/Bratislava": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "sk"
+    },
+    "Europe/Brussels": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "be"
+    },
+    "Europe/Bucharest": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "ro"
+    },
+    "Europe/Budapest": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "hu"
+    },
+    "Europe/Busingen": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "de"
+    },
+    "Europe/Chisinau": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "md"
+    },
+    "Europe/Copenhagen": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "dk"
+    },
+    "Europe/Dublin": {
+        "+0000": "GMT",
+        "+0100": "IST",
+        "country": "ie"
+    },
+    "Europe/Gibraltar": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "gi"
+    },
+    "Europe/Guernsey": {
+        "+0000": "GMT",
+        "+0100": "BST",
+        "country": "gg"
+    },
+    "Europe/Helsinki": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "fi"
+    },
+    "Europe/Isle_of_Man": {
+        "+0000": "GMT",
+        "+0100": "BST",
+        "country": "im"
+    },
+    "Europe/Istanbul": {
+        "+0300": "+03",
+        "country": "tr"
+    },
+    "Europe/Jersey": {
+        "+0000": "GMT",
+        "+0100": "BST",
+        "country": "je"
+    },
+    "Europe/Kaliningrad": {
+        "+0200": "EET",
+        "country": "ru"
+    },
+    "Europe/Kirov": {
+        "+0300": "MSK",
+        "country": "ru"
+    },
+    "Europe/Kyiv": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "ua"
+    },
+    "Europe/Lisbon": {
+        "+0000": "WET",
+        "+0100": "WEST",
+        "country": "pt"
+    },
+    "Europe/Ljubljana": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "si"
+    },
+    "Europe/London": {
+        "+0000": "GMT",
+        "+0100": "BST",
+        "country": "gb"
+    },
+    "Europe/Luxembourg": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "lu"
+    },
+    "Europe/Madrid": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "es"
+    },
+    "Europe/Malta": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "mt"
+    },
+    "Europe/Mariehamn": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "ax"
+    },
+    "Europe/Minsk": {
+        "+0300": "+03",
+        "country": "by"
+    },
+    "Europe/Monaco": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "mc"
+    },
+    "Europe/Moscow": {
+        "+0300": "MSK",
+        "country": "ru"
+    },
+    "Europe/Oslo": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "no"
+    },
+    "Europe/Paris": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "fr"
+    },
+    "Europe/Podgorica": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "me"
+    },
+    "Europe/Prague": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "cz"
+    },
+    "Europe/Riga": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "lv"
+    },
+    "Europe/Rome": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "it"
+    },
+    "Europe/Samara": {
+        "+0400": "+04",
+        "country": "ru"
+    },
+    "Europe/San_Marino": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "sm"
+    },
+    "Europe/Sarajevo": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "ba"
+    },
+    "Europe/Saratov": {
+        "+0400": "+04",
+        "country": "ru"
+    },
+    "Europe/Simferopol": {
+        "+0300": "MSK",
+        "country": "ua"
+    },
+    "Europe/Skopje": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "mk"
+    },
+    "Europe/Sofia": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "bg"
+    },
+    "Europe/Stockholm": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "se"
+    },
+    "Europe/Tallinn": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "ee"
+    },
+    "Europe/Tirane": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "al"
+    },
+    "Europe/Ulyanovsk": {
+        "+0400": "+04",
+        "country": "ru"
+    },
+    "Europe/Vaduz": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "li"
+    },
+    "Europe/Vatican": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "va"
+    },
+    "Europe/Vienna": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "at"
+    },
+    "Europe/Vilnius": {
+        "+0200": "EET",
+        "+0300": "EEST",
+        "country": "lt"
+    },
+    "Europe/Volgograd": {
+        "+0300": "MSK",
+        "country": "ru"
+    },
+    "Europe/Warsaw": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "pl"
+    },
+    "Europe/Zagreb": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "hr"
+    },
+    "Europe/Zurich": {
+        "+0100": "CET",
+        "+0200": "CEST",
+        "country": "ch"
+    },
+    "Indian/Antananarivo": {
+        "+0300": "EAT",
+        "country": "mg"
+    },
+    "Indian/Chagos": {
+        "+0600": "+06",
+        "country": "io"
+    },
+    "Indian/Christmas": {
+        "+0700": "+07",
+        "country": "cx"
+    },
+    "Indian/Cocos": {
+        "+0630": "+0630",
+        "country": "cc"
+    },
+    "Indian/Comoro": {
+        "+0300": "EAT",
+        "country": "km"
+    },
+    "Indian/Kerguelen": {
+        "+0500": "+05",
+        "country": "tf"
+    },
+    "Indian/Mahe": {
+        "+0400": "+04",
+        "country": "sc"
+    },
+    "Indian/Maldives": {
+        "+0500": "+05",
+        "country": "mv"
+    },
+    "Indian/Mauritius": {
+        "+0400": "+04",
+        "country": "mu"
+    },
+    "Indian/Mayotte": {
+        "+0300": "EAT",
+        "country": "yt"
+    },
+    "Indian/Reunion": {
+        "+0400": "+04",
+        "country": "re"
+    },
+    "Pacific/Apia": {
+        "+1300": "+13",
+        "country": "ws"
+    },
+    "Pacific/Auckland": {
+        "+1200": "NZST",
+        "+1300": "NZDT",
+        "country": "nz"
+    },
+    "Pacific/Bougainville": {
+        "+1100": "+11",
+        "country": "pg"
+    },
+    "Pacific/Chatham": {
+        "+1245": "+1245",
+        "+1345": "+1345",
+        "country": "nz"
+    },
+    "Pacific/Chuuk": {
+        "+1000": "+10",
+        "country": "fm"
+    },
+    "Pacific/Easter": {
+        "-0500": "-05",
+        "-0600": "-06",
+        "country": "cl"
+    },
+    "Pacific/Efate": {
+        "+1100": "+11",
+        "country": "vu"
+    },
+    "Pacific/Fakaofo": {
+        "+1300": "+13",
+        "country": "tk"
+    },
+    "Pacific/Fiji": {
+        "+1200": "+12",
+        "country": "fj"
+    },
+    "Pacific/Funafuti": {
+        "+1200": "+12",
+        "country": "tv"
+    },
+    "Pacific/Galapagos": {
+        "-0600": "-06",
+        "country": "ec"
+    },
+    "Pacific/Gambier": {
+        "-0900": "-09",
+        "country": "pf"
+    },
+    "Pacific/Guadalcanal": {
+        "+1100": "+11",
+        "country": "sb"
+    },
+    "Pacific/Guam": {
+        "+1000": "ChST",
+        "country": "gu"
+    },
+    "Pacific/Honolulu": {
+        "-1000": "HST",
+        "country": "us"
+    },
+    "Pacific/Kanton": {
+        "+1300": "+13",
+        "country": "ki"
+    },
+    "Pacific/Kiritimati": {
+        "+1400": "+14",
+        "country": "ki"
+    },
+    "Pacific/Kosrae": {
+        "+1100": "+11",
+        "country": "fm"
+    },
+    "Pacific/Kwajalein": {
+        "+1200": "+12",
+        "country": "mh"
+    },
+    "Pacific/Majuro": {
+        "+1200": "+12",
+        "country": "mh"
+    },
+    "Pacific/Marquesas": {
+        "-0930": "-0930",
+        "country": "pf"
+    },
+    "Pacific/Midway": {
+        "-1100": "SST",
+        "country": "um"
+    },
+    "Pacific/Nauru": {
+        "+1200": "+12",
+        "country": "nr"
+    },
+    "Pacific/Niue": {
+        "-1100": "-11",
+        "country": "nu"
+    },
+    "Pacific/Norfolk": {
+        "+1100": "+11",
+        "+1200": "+12",
+        "country": "nf"
+    },
+    "Pacific/Noumea": {
+        "+1100": "+11",
+        "country": "nc"
+    },
+    "Pacific/Pago_Pago": {
+        "-1100": "SST",
+        "country": "as"
+    },
+    "Pacific/Palau": {
+        "+0900": "+09",
+        "country": "pw"
+    },
+    "Pacific/Pitcairn": {
+        "-0800": "-08",
+        "country": "pn"
+    },
+    "Pacific/Pohnpei": {
+        "+1100": "+11",
+        "country": "fm"
+    },
+    "Pacific/Port_Moresby": {
+        "+1000": "+10",
+        "country": "pg"
+    },
+    "Pacific/Rarotonga": {
+        "-1000": "-10",
+        "country": "ck"
+    },
+    "Pacific/Saipan": {
+        "+1000": "ChST",
+        "country": "mp"
+    },
+    "Pacific/Tahiti": {
+        "-1000": "-10",
+        "country": "pf"
+    },
+    "Pacific/Tarawa": {
+        "+1200": "+12",
+        "country": "ki"
+    },
+    "Pacific/Tongatapu": {
+        "+1300": "+13",
+        "country": "to"
+    },
+    "Pacific/Wake": {
+        "+1200": "+12",
+        "country": "um"
+    },
+    "Pacific/Wallis": {
+        "+1200": "+12",
+        "country": "wf"
+    }
+}

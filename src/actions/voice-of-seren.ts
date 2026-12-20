@@ -1,6 +1,7 @@
 import streamDeck, { action, SingletonAction, type DidReceiveSettingsEvent, type KeyDownEvent, type WillAppearEvent, type WillDisappearEvent } from "@elgato/streamdeck";
 import { readFileSync } from "node:fs";
 import { clans, latest, nextTick, status, type Report } from "../seren";
+import { serenFace } from "../seren-art";
 import { RefreshFeedback } from "../feedback";
 
 type Settings = { report?: Report, feedbackSeconds?: number, refreshMinutes?: number };
@@ -11,21 +12,13 @@ const icons = new Map(clans.map(name => [
 
 function image(report: Report | undefined, feedback: boolean) {
 	const label = feedback ? "REFRESHING" : report ? status(report, Date.now()) : "NO REPORT";
-	const color = feedback ? "#ffffff" : label === "ACTIVE" ? "#86e6fa" : "#ffcb78";
-	const pair = feedback && !report ? "" : report ? [report.district1, report.district2].map((name, i) => `
-		<image x="${4 + i * 72}" y="29" width="64" height="77" xlink:href="data:image/png;base64,${icons.get(name)}"/>
-		<text x="${36 + i * 72}" y="129" font-size="${name.length > 8 ? 13 : 15}">${name}</text>`).join("")
-		: '<text x="72" y="82" font-size="18">Press to retry</text>';
-	const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144" height="144" viewBox="0 0 144 144">
-		<rect width="144" height="144" fill="${feedback ? "#07556b" : "#0c1c2b"}"/>
-		<g fill="white" font-family="Arial" text-anchor="middle">
-			<text x="72" y="${feedback && !report ? 78 : 19}" font-weight="bold" fill="${color}" font-size="${label.length > 15 ? 12 : 16}">${label}</text>
-			${pair}
-		</g></svg>`;
+	const names = report ? [report.district1, report.district2] : [];
+	const face = serenFace(label, names, name => `data:image/png;base64,${icons.get(name)}`);
+	const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144" height="144" viewBox="0 0 144 144">${face}</svg>`;
 	return "data:image/svg+xml;base64," + Buffer.from(svg).toString("base64");
 }
 
-@action({ UUID: "sh.finley.kyle.runescape.voice-of-seren" })
+@action({ UUID: "sh.finley.kyle.runehud.voice-of-seren" })
 export class VoiceOfSeren extends SingletonAction<Settings> {
 	private feedback = new RefreshFeedback();
 	private visible = new Map<string, number | undefined>();
@@ -79,7 +72,7 @@ export class VoiceOfSeren extends SingletonAction<Settings> {
 	private async update() {
 		try {
 			const response = await fetch("https://api.weirdgloop.org/runescape/vos/history", {
-				headers: { "User-Agent": "streamdeck-runescape/0.1 (github.com/ITProKyle/streamdeck-runescape)" },
+				headers: { "User-Agent": "RuneHUD/0.1 (github.com/ITProKyle/RuneHUD.sdPlugin)" },
 				signal: AbortSignal.timeout(10000),
 				cache: "no-store"
 			});

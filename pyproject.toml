@@ -1,5 +1,5 @@
 [project]
-name = "streamdeck-runescape"
+name = "runehud.sdplugin"
 version = "0.0.0"
 authors = [
   { email = "kyle@finley.sh", name = "Kyle Finley" },

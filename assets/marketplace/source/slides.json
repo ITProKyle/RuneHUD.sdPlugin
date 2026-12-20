@@ -68,12 +68,31 @@
         ],
         "titleSpacing": 127
     },
+    "04-stream-deck": {
+        "body": [
+            "Check both clans",
+            "while you play."
+        ],
+        "key": {
+            "clans": [
+                "Meilyr",
+                "Hefin"
+            ],
+            "label": "ACTIVE"
+        },
+        "layout": "device",
+        "tag": "RuneHUD",
+        "title": [
+            "Voice of",
+            "Seren"
+        ]
+    },
     "thumbnail": {
         "body": [
             "Clan bonuses on your Stream Deck"
         ],
         "layout": "landscape",
-        "tag": "RuneScape",
+        "tag": "RuneHUD",
         "title": [
             "Voice of Seren"
         ]
@@ -92,7 +111,7 @@
         "layout": "cover",
         "tag": "Stream Deck Plugin",
         "title": [
-            "RuneScape"
+            "RuneHUD"
         ]
     }
 }
