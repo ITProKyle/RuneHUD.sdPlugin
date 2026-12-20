@@ -19,5 +19,5 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: make format.check
+      - run: make lint.prettier
       - run: make lint
