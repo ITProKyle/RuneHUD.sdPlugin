@@ -66,3 +66,9 @@ repos:
           (?x)^(
             .github/pull_request_template.md
           )$
+  - repo: https://github.com/oxc-project/mirrors-oxfmt
+    rev: v0.83.0
+    hooks:
+      - id: oxfmt
+        types_or: [text]
+        files: '\.([cm]?[jt]s|html)$'

@@ -4,17 +4,20 @@ This project is a Stream Deck plugin built with [`@elgato/streamdeck`](https://g
 
 ## Commands
 
-- `make help`: List available `Make` commands.
-  - `make build`: Builds the project for testing.
-  - `make fix`: Runs all available fixes (`run.pre-commit`, etc).
-  - `make fix.md`: Runs markdown fixes (via `pre-commit`).
-  - `make lint`: Run linters.
-  - `make pack`: Packages the plugin for distribution.
-  - `make run.pre-commit`: Runs `pre-commit` to check files, apply automatic formatting, etc.
-  - `make setup`: Setup development environment (e.g. `poetry sync`, `npm ci`)
-  - `make spellcheck`: Runs `cspell` to check spelling.
-  - `make test`: Run tests.
-  - `make watch`: Watches for file changes, automatically running `build` when change is detected.
+- `make help` lists available targets.
+- `make setup` installs dependencies and pre-commit hooks.
+- `make build` builds the plugin for testing.
+- `make watch` links the plugin and rebuilds it when files change.
+- `make test` runs the Node.js tests.
+- `make fix.oxfmt` formats JavaScript, TypeScript and HTML with Oxfmt.
+- `make lint.oxfmt` checks formatting without changing files.
+- `make lint` checks JavaScript, TypeScript and inline scripts with ESLint and validates HTML with HTML-Validate.
+- `make fix.eslint` applies available ESLint and HTML-Validate fixes.
+- `make fix` runs `make fix.eslint`, `make fix.oxfmt` and `make run.pre-commit` in sequence.
+- `make run.pre-commit` runs the configured pre-commit hooks on all files.
+- `make fix.md` formats Markdown with mdformat.
+- `make spellcheck` runs cspell.
+- `make pack` builds and packages the plugin for distribution.
 
 ## Boundaries
 

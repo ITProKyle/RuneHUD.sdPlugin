@@ -6,18 +6,32 @@ ifeq ($(CI), yes)
 	PRE_COMMIT_OPTS = --show-diff-on-failure --verbose
 endif
 
+.PHONY: help build fix fix.md fix.oxfmt lint.oxfmt lint fix.eslint pack run.pre-commit setup setup.npm setup.poetry setup.pre-commit spellcheck test watch
+
 help: ## show this message
 	@awk \
-		'BEGIN {FS = ":.*##"; printf "\nUsage: make \033[36m<target>\033[0m\n"} /^[a-zA-Z_-]+:.*?##/ { printf "  \033[36m%-30s\033[0m %s\n", $$1, $$2 } /^##@/ { printf "\n\033[1m%s\033[0m\n", substr($$0, 5) }' \
+		'BEGIN {FS = ":.*##"; printf "\nUsage: make \033[36m<target>\033[0m\n"} /^[a-zA-Z_.-]+:.*?##/ { printf "  \033[36m%-30s\033[0m %s\n", $$1, $$2 } /^##@/ { printf "\n\033[1m%s\033[0m\n", substr($$0, 5) }' \
 		$(MAKEFILE_LIST)
 
 build: ## build the project for testing
 	@npm run build
 
-fix: run.pre-commit ## run all automatic fixes
+fix: fix.eslint fix.oxfmt run.pre-commit ## run all automatic fixes
 
 fix.md: ## automatically fix markdown files
 	@poetry run pre-commit run mdformat --all-files
+
+fix.oxfmt: ## format JavaScript, TypeScript and HTML
+	@npm run format
+
+lint.oxfmt: ## check formatting without modifying files
+	@npm run format:check
+
+lint: ## lint JavaScript, TypeScript and HTML
+	@npm run lint
+
+fix.eslint: ## apply automatic lint fixes
+	@npm run lint:fix
 
 pack: build ## package the project for distribution
 	@npm run-script pack
@@ -51,7 +65,7 @@ spellcheck: ## run cspell
 		--show-context
 
 test: ## run tests
-	@echo "No tests defined for this project"
+	@npm test
 
 watch: ## watch for file changes
 	@npm run-script watch

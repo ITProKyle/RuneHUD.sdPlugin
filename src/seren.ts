@@ -1,5 +1,5 @@
 export const clans = ["Amlodd", "Cadarn", "Crwys", "Hefin", "Iorwerth", "Ithell", "Meilyr", "Trahaearn"];
-export type Report = { timestamp: string, district1: string, district2: string };
+export type Report = { timestamp: string; district1: string; district2: string };
 
 const hour = 3_600_000;
 
@@ -7,8 +7,13 @@ export function latest(rows: unknown, now: number): Report | undefined {
 	if (!Array.isArray(rows)) return;
 	let result: Report | undefined;
 	for (const row of rows) {
-		if (!clans.includes(row?.district1) || !clans.includes(row.district2)
-			|| row.district1 === row.district2 || typeof row.timestamp !== "string") continue;
+		if (
+			!clans.includes(row?.district1) ||
+			!clans.includes(row.district2) ||
+			row.district1 === row.district2 ||
+			typeof row.timestamp !== "string"
+		)
+			continue;
 		const time = Date.parse(row.timestamp);
 		if (time <= now && (!result || time > Date.parse(result.timestamp))) {
 			result = { district1: row.district1, district2: row.district2, timestamp: row.timestamp };
@@ -35,6 +40,10 @@ export function status(report: Report, now: number) {
 	const time = new Date(report.timestamp);
 	if (Math.floor(time.getTime() / hour) === Math.floor(now / hour)) return "ACTIVE";
 	const iso = time.toISOString();
-	return "LAST " + (iso.slice(0, 10) === new Date(now).toISOString().slice(0, 10)
-		? "" : iso.slice(5, 10) + " ") + iso.slice(11, 16) + " UTC";
+	return (
+		"LAST " +
+		(iso.slice(0, 10) === new Date(now).toISOString().slice(0, 10) ? "" : iso.slice(5, 10) + " ") +
+		iso.slice(11, 16) +
+		" UTC"
+	);
 }

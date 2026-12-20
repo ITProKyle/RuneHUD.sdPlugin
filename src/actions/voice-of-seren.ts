@@ -1,19 +1,29 @@
-import streamDeck, { action, SingletonAction, type DidReceiveSettingsEvent, type KeyDownEvent, type WillAppearEvent, type WillDisappearEvent } from "@elgato/streamdeck";
+import streamDeck, {
+	action,
+	SingletonAction,
+	type DidReceiveSettingsEvent,
+	type KeyDownEvent,
+	type WillAppearEvent,
+	type WillDisappearEvent,
+} from "@elgato/streamdeck";
 import { readFileSync } from "node:fs";
 import { clans, latest, nextTick, status, type Report } from "../seren";
 import { serenFace } from "../seren-art";
 import { RefreshFeedback } from "../feedback";
 
-type Settings = { report?: Report, feedbackSeconds?: number, refreshMinutes?: number };
+type Settings = { report?: Report; feedbackSeconds?: number; refreshMinutes?: number };
 
-const icons = new Map(clans.map(name => [
-	name, readFileSync(new URL(`../imgs/actions/seren/${name}_Clan.png`, import.meta.url), "base64")
-]));
+const icons = new Map(
+	clans.map((name) => [
+		name,
+		readFileSync(new URL(`../imgs/actions/seren/${name}_Clan.png`, import.meta.url), "base64"),
+	]),
+);
 
 function image(report: Report | undefined, feedback: boolean) {
 	const label = feedback ? "REFRESHING" : report ? status(report, Date.now()) : "NO REPORT";
 	const names = report ? [report.district1, report.district2] : [];
-	const face = serenFace(label, names, name => `data:image/png;base64,${icons.get(name)}`);
+	const face = serenFace(label, names, (name) => `data:image/png;base64,${icons.get(name)}`);
 	const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144" height="144" viewBox="0 0 144 144">${face}</svg>`;
 	return "data:image/svg+xml;base64," + Buffer.from(svg).toString("base64");
 }
@@ -66,7 +76,9 @@ export class VoiceOfSeren extends SingletonAction<Settings> {
 	}
 
 	private refresh() {
-		return this.pending ??= this.update().finally(() => { this.pending = undefined; });
+		return (this.pending ??= this.update().finally(() => {
+			this.pending = undefined;
+		}));
 	}
 
 	private async update() {
@@ -74,10 +86,10 @@ export class VoiceOfSeren extends SingletonAction<Settings> {
 			const response = await fetch("https://api.weirdgloop.org/runescape/vos/history", {
 				headers: { "User-Agent": "RuneHUD/0.1 (github.com/ITProKyle/RuneHUD.sdPlugin)" },
 				signal: AbortSignal.timeout(10000),
-				cache: "no-store"
+				cache: "no-store",
 			});
 			if (!response.ok) throw new Error(`HTTP ${response.status}`);
-			const body = await response.json() as { data?: unknown };
+			const body = (await response.json()) as { data?: unknown };
 			const report = latest(body.data, Date.now());
 			if (!report) throw new Error("No valid Voice of Seren reports");
 			this.report = latest([report, this.report], Date.now());
@@ -93,7 +105,7 @@ export class VoiceOfSeren extends SingletonAction<Settings> {
 			if (!key.isKey() || (onlyId && key.id !== onlyId)) continue;
 			try {
 				await key.setImage(image(report, this.feedback.active(key.id)));
-				if (save && report) await key.setSettings({ ...await key.getSettings(), report });
+				if (save && report) await key.setSettings({ ...(await key.getSettings()), report });
 			} catch (error) {
 				streamDeck.logger.warn("Voice of Seren display update failed", error);
 			}

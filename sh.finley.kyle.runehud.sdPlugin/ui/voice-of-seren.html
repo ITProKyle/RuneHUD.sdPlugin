@@ -1,58 +1,97 @@
 <!doctype html>
 <html lang="en">
-<head>
-	<meta charset="utf-8">
-	<title>Voice of Seren</title>
-	<style>
-		body { color: #ccc; font: 12px system-ui; margin: 12px; }
-		p { line-height: 1.45; }
-		summary { color: white; cursor: pointer; }
-		input { color: white; background: #393939; border: 0; padding: 6px; width: 62px; margin: 0 6px; }
-	</style>
-</head>
-<body>
-	<p>See the names and crests of the two clans receiving the Voice of Seren bonus in Prifddinas. Press the key to check for a new report.</p>
-	<label>Hourly refresh delay <input id="refreshMinutes" type="number" min="0" max="59" step="1" value="5" required disabled> minutes</label>
-	<p>Minutes after each hour (0–59). Set to 0 to refresh on the hour.</p>
-	<label>Refresh feedback <input id="feedbackSeconds" type="number" min="0" max="60" step="0.1" value="3" required disabled> seconds</label>
-	<p>Set to 0 to hide feedback on key presses.</p>
-	<details>
-		<summary>How Voice of Seren works</summary>
-		<p>The key reads community reports from Weird Gloop’s Voice of Seren history feed, the same source the RuneScape Wiki uses. The clan crests come from the wiki and are stored with the plugin.</p>
-		<p>The key checks when it appears and, by default, five minutes past each hour to give players time to report the new pair. All visible Voice of Seren keys share the latest report.</p>
-		<p><strong>ACTIVE</strong> means the report covers the current UTC hour. If a new report is missing or the feed is unavailable, <strong>LAST</strong> shows the most recent known pair and the hour they were active in UTC. The key saves that report across restarts.</p>
-		<p><strong>NO REPORT</strong> means there’s no saved or available report. Press to retry. <strong>REFRESHING</strong> confirms your press for the duration you set above.</p>
-	</details>
-	<script>
-		function connectElgatoStreamDeckSocket(port, context, event, info, actionInfo) {
-			const inputs = document.querySelectorAll("input");
-			const socket = new WebSocket("ws://127.0.0.1:" + port);
-			let settings = JSON.parse(actionInfo).payload.settings;
-			const display = () => {
-				for (const input of inputs) {
-					if (document.activeElement !== input) input.value = settings[input.id] ?? input.defaultValue;
-				}
-			};
-			display();
-			socket.onopen = () => {
-				socket.send(JSON.stringify({ event, uuid: context }));
-				for (const input of inputs) input.disabled = false;
-			};
-			socket.onmessage = ({ data }) => {
-				const message = JSON.parse(data);
-				if (message.event !== "didReceiveSettings") return;
-				settings = message.payload.settings;
+	<head>
+		<meta charset="utf-8" />
+		<title>Voice of Seren</title>
+		<style>
+			body {
+				color: #ccc;
+				font: 12px system-ui;
+				margin: 12px;
+			}
+			p {
+				line-height: 1.45;
+			}
+			summary {
+				color: white;
+				cursor: pointer;
+			}
+			input {
+				color: white;
+				background: #393939;
+				border: 0;
+				padding: 6px;
+				width: 62px;
+				margin: 0 6px;
+			}
+		</style>
+	</head>
+	<body>
+		<p>
+			See the names and crests of the two clans receiving the Voice of Seren bonus in Prifddinas. Press the key to check
+			for a new report.
+		</p>
+		<label
+			>Hourly refresh delay
+			<input id="refreshMinutes" type="number" min="0" max="59" step="1" value="5" required disabled /> minutes</label
+		>
+		<p>Minutes after each hour (0–59). Set to 0 to refresh on the hour.</p>
+		<label
+			>Refresh feedback
+			<input id="feedbackSeconds" type="number" min="0" max="60" step="0.1" value="3" required disabled />
+			seconds</label
+		>
+		<p>Set to 0 to hide feedback on key presses.</p>
+		<details>
+			<summary>How Voice of Seren works</summary>
+			<p>
+				The key reads community reports from Weird Gloop’s Voice of Seren history feed, the same source the RuneScape
+				Wiki uses. The clan crests come from the wiki and are stored with the plugin.
+			</p>
+			<p>
+				The key checks when it appears and, by default, five minutes past each hour to give players time to report the
+				new pair. All visible Voice of Seren keys share the latest report.
+			</p>
+			<p>
+				<strong>ACTIVE</strong> means the report covers the current UTC hour. If a new report is missing or the feed is
+				unavailable, <strong>LAST</strong> shows the most recent known pair and the hour they were active in UTC. The
+				key saves that report across restarts.
+			</p>
+			<p>
+				<strong>NO REPORT</strong> means there’s no saved or available report. Press to retry.
+				<strong>REFRESHING</strong> confirms your press for the duration you set above.
+			</p>
+		</details>
+		<script>
+			function connectElgatoStreamDeckSocket(port, context, event, info, actionInfo) {
+				const inputs = document.querySelectorAll("input");
+				const socket = new WebSocket("ws://127.0.0.1:" + port);
+				let settings = JSON.parse(actionInfo).payload.settings;
+				const display = () => {
+					for (const input of inputs) {
+						if (document.activeElement !== input) input.value = settings[input.id] ?? input.defaultValue;
+					}
+				};
 				display();
-			};
-			document.onchange = ({ target: input }) => {
-				if (!input.validity.valid) {
-					input.value = settings[input.id] ?? input.defaultValue;
-					return;
-				}
-				settings[input.id] = input.valueAsNumber;
-				socket.send(JSON.stringify({ event: "setSettings", context, payload: settings }));
-			};
-		}
-	</script>
-</body>
+				socket.onopen = () => {
+					socket.send(JSON.stringify({ event, uuid: context }));
+					for (const input of inputs) input.disabled = false;
+				};
+				socket.onmessage = ({ data }) => {
+					const message = JSON.parse(data);
+					if (message.event !== "didReceiveSettings") return;
+					settings = message.payload.settings;
+					display();
+				};
+				document.onchange = ({ target: input }) => {
+					if (!input.validity.valid) {
+						input.value = settings[input.id] ?? input.defaultValue;
+						return;
+					}
+					settings[input.id] = input.valueAsNumber;
+					socket.send(JSON.stringify({ event: "setSettings", context, payload: settings }));
+				};
+			}
+		</script>
+	</body>
 </html>

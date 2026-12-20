@@ -13,8 +13,19 @@ test("uses the newest valid pair even if history is unordered or cached", () => 
 });
 
 test("rejects missing, malformed and duplicate districts", () => {
-	assert.equal(latest([null, {}, { ...report, district1: "Unknown" },
-		{ ...report, district2: "Hefin" }, { ...report, timestamp: "invalid" }], hour), undefined);
+	assert.equal(
+		latest(
+			[
+				null,
+				{},
+				{ ...report, district1: "Unknown" },
+				{ ...report, district2: "Hefin" },
+				{ ...report, timestamp: "invalid" },
+			],
+			hour,
+		),
+		undefined,
+	);
 });
 
 test("marks stale reports at the UTC hour boundary and dates older reports", () => {

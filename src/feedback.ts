@@ -12,13 +12,15 @@ export class RefreshFeedback {
 
 	start(id: string, seconds: number | undefined, redraw: () => void) {
 		this.clear(id);
-		const duration = seconds !== undefined && Number.isFinite(seconds) && seconds >= 0 && seconds <= 60
-			? seconds : 3;
+		const duration = seconds !== undefined && Number.isFinite(seconds) && seconds >= 0 && seconds <= 60 ? seconds : 3;
 		if (duration) {
-			this.timers.set(id, setTimeout(() => {
-				this.timers.delete(id);
-				redraw();
-			}, duration * 1000));
+			this.timers.set(
+				id,
+				setTimeout(() => {
+					this.timers.delete(id);
+					redraw();
+				}, duration * 1000),
+			);
 		}
 		redraw();
 	}

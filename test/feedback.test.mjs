@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { RefreshFeedback } from "../src/feedback.ts";
 
-test("feedback begins immediately and expires after three seconds by default", t => {
+test("feedback begins immediately and expires after three seconds by default", (t) => {
 	t.mock.timers.enable({ apis: ["setTimeout"] });
 	const feedback = new RefreshFeedback();
 	const states = [];
@@ -13,7 +13,7 @@ test("feedback begins immediately and expires after three seconds by default", t
 	assert.deepEqual(states, [true, false]);
 });
 
-test("repeated presses restart only the pressed key's duration", t => {
+test("repeated presses restart only the pressed key's duration", (t) => {
 	t.mock.timers.enable({ apis: ["setTimeout"] });
 	const feedback = new RefreshFeedback();
 	feedback.start("a", 1, () => {});
@@ -27,7 +27,7 @@ test("repeated presses restart only the pressed key's duration", t => {
 	assert.equal(feedback.active("a"), false);
 });
 
-test("zero disables feedback and disappearing keys cancel redraws", t => {
+test("zero disables feedback and disappearing keys cancel redraws", (t) => {
 	t.mock.timers.enable({ apis: ["setTimeout"] });
 	const feedback = new RefreshFeedback();
 	let draws = 0;

@@ -1,3 +1,5 @@
+/* global clockZones */
+/* exported updateZones */
 // The catalog uses IANA abbreviations indexed by the current UTC offset.
 function updateZones(select, now) {
 	const selected = select.value;
@@ -6,7 +8,11 @@ function updateZones(select, now) {
 		let offset;
 		try {
 			const format = new Intl.DateTimeFormat("en", { timeZone: id, timeZoneName: "longOffset" });
-			offset = format.formatToParts(now).find(part => part.type === "timeZoneName").value.slice(3) || "+00:00";
+			offset =
+				format
+					.formatToParts(now)
+					.find((part) => part.type === "timeZoneName")
+					.value.slice(3) || "+00:00";
 		} catch {
 			// Skip identifiers not supported in this version of the inspector.
 			continue;

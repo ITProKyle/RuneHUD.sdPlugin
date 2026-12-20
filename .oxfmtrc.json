@@ -1,0 +1,10 @@
+{
+    "ignorePatterns": [
+        ".venv/**",
+        "dist/**",
+        "*.sdPlugin/bin/**",
+        "*.sdPlugin/logs/**"
+    ],
+    "printWidth": 120,
+    "useTabs": true
+}

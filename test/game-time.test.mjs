@@ -7,7 +7,10 @@ test("game time converts local offsets to zero-padded UTC", () => {
 });
 
 test("clock aligns to minute boundaries through hour and midnight rollover", () => {
-	for (const [hour, expected] of [[12, "13:00"], [23, "00:00"]]) {
+	for (const [hour, expected] of [
+		[12, "13:00"],
+		[23, "00:00"],
+	]) {
 		const now = Date.UTC(2026, 11, 31, hour, 59, 59, 999);
 		assert.deepEqual(gameTime(now), { time: hour + ":59", delay: 1 });
 		assert.deepEqual(gameTime(now + 1), { time: expected, delay: 60000 });
