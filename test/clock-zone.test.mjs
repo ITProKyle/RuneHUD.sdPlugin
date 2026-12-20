@@ -32,7 +32,7 @@ test("each regional clock has a flag and retains its full identifier with chat e
 	for (const id of Object.keys(zones)) {
 		const { face } = zone(id);
 		const { svg } = clockFrame(face, "12:34", 0, { motion: "wave" });
-		assert.match(svg, /data:image\/png;base64,iVBOR/);
+		assert.match(svg, /data:image\/png;base64,iVBOR/); // cspell:words VBOR
 		assert.equal(
 			[...svg.matchAll(/<text[^>]+>([^<]+)<\/text>/g)]
 				.slice(0, id.split("/").length)
@@ -63,5 +63,5 @@ test("selector labels the default, current abbreviations and signed offsets", ()
 	update(select, Date.UTC(2026, 6, 1));
 	assert.equal(select.options[0].text, "Gielinor · UTC · UTC+00:00 (default)");
 	assert.ok(select.options.some((option) => option.text === "America/New_York · EDT · UTC-04:00"));
-	assert.ok(select.options.some((option) => option.text === "Asia/Kolkata · IST · UTC+05:30"));
+	assert.ok(select.options.some((option) => option.text === "Asia/Kolkata · IST · UTC+05:30")); // cspell:words Kolkata
 });

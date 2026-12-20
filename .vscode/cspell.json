@@ -1,5 +1,9 @@
 {
     "allowCompoundWords": true,
+    "ignorePaths": [
+        "sh.finley.kyle.runehud.sdPlugin/imgs/actions/clock/flags/LICENSE.txt",
+        "sh.finley.kyle.runehud.sdPlugin/ui/zones.json"
+    ],
     "import": [
         "@itprokyle/cspell-dict/cspell-ext.json"
     ],
@@ -10,6 +14,8 @@
         "Cadarn",
         "Crwys",
         "elgato",
+        "Falador",
+        "Gielinor",
         "Gloop",
         "Gloop\u2019s",
         "Hefin",
@@ -22,6 +28,7 @@
         "Prifddinas",
         "rsvg",
         "RuneHUD",
+        "sdplugin",
         "Seren",
         "Trahaearn",
         "xlink"
